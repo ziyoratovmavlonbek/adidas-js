@@ -1,0 +1,38 @@
+.footer {
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 20px;
+    padding-right: 20px;
+    background-color: #181D28;
+}
+
+.footer-exit {
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (max-width: 375px) {
+    .footer-exit{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: center;.
+        padding-top: 50px;
+    }
+
+}
+
+
+
+.footer-exit-catigori {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-exit__man {
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 20px;
+    color: #fff;
+}

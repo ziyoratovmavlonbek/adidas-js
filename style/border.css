@@ -1,0 +1,17 @@
+.border {
+    display: flex;
+    flex-direction: column;
+    padding-top: 25px;
+    align-items: center;
+    padding-bottom: 30px;
+
+}
+
+.border-world {
+    display: flex;
+    align-items: center;
+    padding-bottom: 26px;
+}
+.border-world__hp{
+    padding-bottom: 30px;
+}

@@ -1,0 +1,28 @@
+.akn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     padding-bottom: 300px;
+    padding-top: -30px;
+}
+
+.akn-angl {
+    padding-bottom: 20px;
+    display: flex;
+    align-items: center;
+    font-family: "RSB";
+    font-weight: 600;
+    font-size: 22px;
+    color: #000;
+   
+}
+
+.akn-angl__text {
+    max-width: 1110px;
+    width: 100%;
+    font-family: "RR";
+    font-weight: 400;
+    font-size: 15px;
+    color: #000;
+
+}

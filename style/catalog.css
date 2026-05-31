@@ -1,0 +1,23 @@
+.catalog{
+   display: flex;
+    align-items: center;
+    padding-bottom: 25px;
+    padding-top: 200px;
+    max-width: 300px;
+    width: 100%;
+   
+}
+
+@media (max-width: 360px) {
+    .catalog-box{
+        max-width: 500px;
+
+    }
+    .catalog-box__img{
+        width: 100%;
+    }
+}
+.catalog-itms{
+    display: flex;
+    flex-grow: 1;
+}
